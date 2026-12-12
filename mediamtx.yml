@@ -1,0 +1,11 @@
+hls: yes
+hlsAddress: :10000
+hlsAllowOrigin: '*'
+
+authMethod: http
+authHTTPAddress: https://fattoria-ardea-shop.onrender.com/api/verifica-stream
+
+paths:
+  vigi:
+    source: rtsp://admin:PASSWORD_VIGI@IP_PUBBLICO_LINKEM:554/stream2
+    sourceOnDemand: yes
